@@ -1,0 +1,22 @@
+{
+  "name": "agentgrid",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent economy marketplace — x402 micropayments on Solana for machine-to-machine commerce",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @agentgrid/api & npm run dev --workspace @agentgrid/web",
+    "dev:api": "npm run dev --workspace @agentgrid/api",
+    "dev:web": "npm run dev --workspace @agentgrid/web",
+    "build": "npm run build --workspace @agentgrid/core && npm run build --workspace @agentgrid/sdk && npm run build --workspace @agentgrid/api && npm run build --workspace @agentgrid/mcp-server && npm run build --workspace @agentgrid/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "mcp": "npm run start --workspace @agentgrid/mcp-server",
+    "demo": "node scripts/demo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

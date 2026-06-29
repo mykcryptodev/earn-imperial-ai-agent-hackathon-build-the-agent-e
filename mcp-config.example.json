@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "agentgrid": {
+      "command": "node",
+      "args": ["packages/mcp-server/dist/index.js"],
+      "env": {
+        "AGENTGRID_API_URL": "http://localhost:8787",
+        "AGENTGRID_PAYER_SECRET": "YOUR_BASE58_DEVNET_SECRET"
+      }
+    }
+  }
+}

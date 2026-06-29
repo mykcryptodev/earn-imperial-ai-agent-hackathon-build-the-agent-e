@@ -1,0 +1,27 @@
+{
+  "name": "@agentgrid/mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "agentgrid-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@agentgrid/core": "*",
+    "@agentgrid/sdk": "*",
+    "@modelcontextprotocol/sdk": "^1.11.4",
+    "@solana/web3.js": "^1.98.2",
+    "bs58": "^6.0.0",
+    "zod": "^3.25.28"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
